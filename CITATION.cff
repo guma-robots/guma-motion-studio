@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you reference GUMA Motion Studio in your research or engineering work, please cite it as below."
+title: "GUMA Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, Neural Seam Stitching, and 50Hz Physics Anti-Jitter Repair for Humanoid Fleets"
+authors:
+  - name: "GUMA Robots Systems Engineering Team"
+date-released: "2026-12-09"
+url: "https://github.com/guma-robots/guma-motion-studio"
+license: Apache-2.0
