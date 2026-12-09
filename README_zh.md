@@ -11,11 +11,13 @@
   <img src="https://img.shields.io/badge/Platform-Unitree_G1_(29--DoF)-0F172A?style=flat-square" alt="适配平台 Unitree G1 29-DoF">
   <img src="https://img.shields.io/badge/Control_Rate-50_Hz_Closed--Loop-2563EB?style=flat-square" alt="50 Hz 闭环控制">
   <img src="https://img.shields.io/badge/Motion_Bank-140%2C966_Clips-0D9488?style=flat-square" alt="140,966 动作库">
+  <img src="https://img.shields.io/badge/开放工具-audit__seam__continuity.py（18_单测）-0284C7?style=flat-square" alt="开放接缝防抖审计工具">
   <img src="https://img.shields.io/badge/Core_Engine-Coming_Soon-D97706?style=flat-square" alt="核心组件 Coming Soon">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_(Docs)-475569?style=flat-square" alt="Apache-2.0 文档协议"></a>
 </p>
 
 <p>
+  <a href="#1-秒运行开放接缝连续性与防抖审计工具零依赖"><strong>1 秒快速验证</strong></a> ·
   <a href="#摘要"><strong>摘要</strong></a> ·
   <a href="#核心方法"><strong>核心方法</strong></a> ·
   <a href="#系统工程对比"><strong>工程对比</strong></a> ·
@@ -26,13 +28,41 @@
 
 <p>
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_orchestration.gif" width="100%" alt="GUMA Motion Studio 多场景编排、神经接缝拼接与 50 Hz 物理防抖实机演示">
+  </a>
+  <br>
+  <sub><em>多机 <code>MotionBricks M1（~19 ms/seam）</code> 编排时间轴、50 Hz <code>SONIC v1.1</code> 闭环物理防抖对比与真实 Unitree G1 单脚太极重心平衡 &mdash; <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">点击观看完整 1080P 实拍总览片（34 s MP4）</a></strong>。</em></sub>
+</p>
+
+<p>
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
     <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio 系统架构图">
   </a>
   <br>
-  <sub><em>图 1：GUMA Motion Studio 端到端系统架构 —— 从多场景意图/音频解析与集群关系规划，经确定性接缝契约认证与 MotionBricks M1 神经接缝合成（~19 ms/seam），到 50 Hz SONIC v1.1 / MuJoCo 闭环物理防抖与平衡修复后导出分机同步执行。<strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">观看 1080P 多场景编排与 50 Hz 物理防抖总览实拍片（34 s MP4）</a></strong>。</em></sub>
+  <sub><em>图 1：GUMA Motion Studio 端到端系统架构 —— 从多场景意图/音频解析与集群关系规划，经确定性接缝契约认证与 MotionBricks M1 神经接缝合成（~19 ms/seam），到 50 Hz SONIC v1.1 / MuJoCo 闭环物理防抖与平衡修复后导出分机同步执行。</em></sub>
 </p>
 
 </div>
+
+---
+
+## 1 秒运行开放接缝连续性与防抖审计工具（零依赖）
+
+基于 Python `3.10+` 标准库零依赖运行，按公开 **`perf_program/v1`** 与 **`seam_contract/v1`** 协议对任意 50 Hz 多机动作轨迹 JSON 执行接缝角速度/角加速度跳变检测、三阶加加速度（Jerk RMS）高频防抖评分、骨盆下界（`>= 0.55 m`）、脚穿地硬拦截、倾倒阻尼（`>= 60° / 0.30 s`）及多机机间间距（`>= 0.45 m`）校验：
+
+```bash
+git clone https://github.com/guma-robots/guma-motion-studio.git && cd guma-motion-studio
+
+# 1. 审计示例双机 50 Hz 太极轨迹（支持 JSON / Markdown / 离线 HTML 报告）
+python3 tools/audit_seam_continuity.py examples/sample_perf_program.json
+python3 tools/audit_seam_continuity.py examples/sample_perf_program.json --format markdown
+python3 tools/audit_seam_continuity.py examples/sample_perf_program.json --export-html audit_report.html
+
+# 2. 运行全部 18 项连续性与物理安全不变量单元测试
+python3 -IB -m unittest discover -s tests -v
+```
+
+> **边界说明**：`tools/audit_seam_continuity.py` 仅实现公开 `perf_program/v1` / `seam_contract/v1` 运动学与安全包络审计，不含任何 `MotionBricks M1` / `SONIC v1.1` 核心商业代码或训练权重。
 
 ---
 

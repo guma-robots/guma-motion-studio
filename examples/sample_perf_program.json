@@ -1,0 +1,2209 @@
+{
+  "schema_version": "perf_program/v1",
+  "program_id": "g1-taichi-duet-50hz-demo",
+  "scenario_format": "group_performance",
+  "sample_rate_hz": 50.0,
+  "formation": "line",
+  "robots": [
+    {
+      "robot_id": "g1_lead",
+      "platform": "Unitree_G1_29DoF",
+      "seams": [
+        {
+          "seam_id": "lead_s01",
+          "frame_index": 20,
+          "from_phrase": "taichi_open_stance",
+          "to_phrase": "single_leg_cloud_hands"
+        },
+        {
+          "seam_id": "lead_s02",
+          "frame_index": 40,
+          "from_phrase": "single_leg_cloud_hands",
+          "to_phrase": "closing_salute"
+        }
+      ],
+      "frames": [
+        {
+          "root_xy_m": [
+            0.0,
+            0.0
+          ],
+          "pelvis_z_m": 0.74,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.5,
+          "joint_rad": [
+            0.0,
+            -0.0,
+            0.63,
+            0.27,
+            0.22,
+            0.22
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0019,
+            0.0
+          ],
+          "pelvis_z_m": 0.7409,
+          "left_foot_z_m": 0.0019,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.55,
+          "joint_rad": [
+            0.02856,
+            -0.02856,
+            0.6294,
+            0.2706,
+            0.22377,
+            0.21623
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0038,
+            0.0
+          ],
+          "pelvis_z_m": 0.7419,
+          "left_foot_z_m": 0.0038,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.61,
+          "joint_rad": [
+            0.05692,
+            -0.05692,
+            0.6276,
+            0.2724,
+            0.22752,
+            0.21248
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0058,
+            0.0
+          ],
+          "pelvis_z_m": 0.7428,
+          "left_foot_z_m": 0.0056,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.66,
+          "joint_rad": [
+            0.08491,
+            -0.08491,
+            0.62462,
+            0.27538,
+            0.23124,
+            0.20876
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0077,
+            0.0
+          ],
+          "pelvis_z_m": 0.7437,
+          "left_foot_z_m": 0.0075,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.72,
+          "joint_rad": [
+            0.11233,
+            -0.11233,
+            0.62048,
+            0.27952,
+            0.23492,
+            0.20508
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0096,
+            0.0
+          ],
+          "pelvis_z_m": 0.7446,
+          "left_foot_z_m": 0.0093,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.77,
+          "joint_rad": [
+            0.139,
+            -0.139,
+            0.6152,
+            0.2848,
+            0.23854,
+            0.20146
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0115,
+            0.0
+          ],
+          "pelvis_z_m": 0.7455,
+          "left_foot_z_m": 0.011,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.82,
+          "joint_rad": [
+            0.16475,
+            -0.16475,
+            0.60881,
+            0.29119,
+            0.24209,
+            0.19791
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0134,
+            0.0
+          ],
+          "pelvis_z_m": 0.7464,
+          "left_foot_z_m": 0.0128,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.87,
+          "joint_rad": [
+            0.18939,
+            -0.18939,
+            0.60137,
+            0.29863,
+            0.24555,
+            0.19445
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0153,
+            0.0
+          ],
+          "pelvis_z_m": 0.7472,
+          "left_foot_z_m": 0.0145,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.93,
+          "joint_rad": [
+            0.21278,
+            -0.21278,
+            0.59292,
+            0.30708,
+            0.24891,
+            0.19109
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0171,
+            0.0
+          ],
+          "pelvis_z_m": 0.748,
+          "left_foot_z_m": 0.0161,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.98,
+          "joint_rad": [
+            0.23474,
+            -0.23474,
+            0.58351,
+            0.31649,
+            0.25215,
+            0.18785
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.019,
+            0.0
+          ],
+          "pelvis_z_m": 0.7488,
+          "left_foot_z_m": 0.0176,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.03,
+          "joint_rad": [
+            0.25514,
+            -0.25514,
+            0.57322,
+            0.32678,
+            0.25527,
+            0.18473
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0209,
+            0.0
+          ],
+          "pelvis_z_m": 0.7496,
+          "left_foot_z_m": 0.0191,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.08,
+          "joint_rad": [
+            0.27384,
+            -0.27384,
+            0.5621,
+            0.3379,
+            0.25825,
+            0.18175
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0227,
+            0.0
+          ],
+          "pelvis_z_m": 0.7503,
+          "left_foot_z_m": 0.0205,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.13,
+          "joint_rad": [
+            0.29071,
+            -0.29071,
+            0.55024,
+            0.34976,
+            0.26107,
+            0.17893
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0246,
+            0.0
+          ],
+          "pelvis_z_m": 0.7509,
+          "left_foot_z_m": 0.0219,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.18,
+          "joint_rad": [
+            0.30564,
+            -0.30564,
+            0.53771,
+            0.36229,
+            0.26374,
+            0.17626
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0264,
+            0.0
+          ],
+          "pelvis_z_m": 0.7516,
+          "left_foot_z_m": 0.0231,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.22,
+          "joint_rad": [
+            0.31854,
+            -0.31854,
+            0.52459,
+            0.37541,
+            0.26623,
+            0.17377
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0282,
+            0.0
+          ],
+          "pelvis_z_m": 0.7521,
+          "left_foot_z_m": 0.0243,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.27,
+          "joint_rad": [
+            0.32931,
+            -0.32931,
+            0.51097,
+            0.38903,
+            0.26854,
+            0.17146
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.03,
+            0.0
+          ],
+          "pelvis_z_m": 0.7527,
+          "left_foot_z_m": 0.0253,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.32,
+          "joint_rad": [
+            0.33788,
+            -0.33788,
+            0.49695,
+            0.40305,
+            0.27066,
+            0.16934
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0317,
+            0.0
+          ],
+          "pelvis_z_m": 0.7531,
+          "left_foot_z_m": 0.0263,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.36,
+          "joint_rad": [
+            0.34421,
+            -0.34421,
+            0.48262,
+            0.41738,
+            0.27258,
+            0.16742
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0335,
+            0.0
+          ],
+          "pelvis_z_m": 0.7536,
+          "left_foot_z_m": 0.0271,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.41,
+          "joint_rad": [
+            0.34823,
+            -0.34823,
+            0.46807,
+            0.43193,
+            0.27429,
+            0.16571
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0352,
+            0.0
+          ],
+          "pelvis_z_m": 0.7539,
+          "left_foot_z_m": 0.0279,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.45,
+          "joint_rad": [
+            0.34994,
+            -0.34994,
+            0.45339,
+            0.44661,
+            0.27579,
+            0.16421
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0369,
+            0.0
+          ],
+          "pelvis_z_m": 0.7543,
+          "left_foot_z_m": 0.0285,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.49,
+          "joint_rad": [
+            0.34931,
+            -0.34931,
+            0.4387,
+            0.4613,
+            0.27706,
+            0.16294
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0386,
+            0.0
+          ],
+          "pelvis_z_m": 0.7545,
+          "left_foot_z_m": 0.0291,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.53,
+          "joint_rad": [
+            0.34635,
+            -0.34635,
+            0.42408,
+            0.47592,
+            0.27811,
+            0.16189
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0403,
+            0.0
+          ],
+          "pelvis_z_m": 0.7547,
+          "left_foot_z_m": 0.0295,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.57,
+          "joint_rad": [
+            0.34108,
+            -0.34108,
+            0.40963,
+            0.49037,
+            0.27894,
+            0.16106
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.042,
+            0.0
+          ],
+          "pelvis_z_m": 0.7549,
+          "left_foot_z_m": 0.0298,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.6,
+          "joint_rad": [
+            0.33354,
+            -0.33354,
+            0.39545,
+            0.50455,
+            0.27953,
+            0.16047
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0436,
+            0.0
+          ],
+          "pelvis_z_m": 0.755,
+          "left_foot_z_m": 0.0299,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.64,
+          "joint_rad": [
+            0.32378,
+            -0.32378,
+            0.38164,
+            0.51836,
+            0.27988,
+            0.16012
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0452,
+            0.0
+          ],
+          "pelvis_z_m": 0.755,
+          "left_foot_z_m": 0.03,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.67,
+          "joint_rad": [
+            0.31185,
+            -0.31185,
+            0.36828,
+            0.53172,
+            0.28,
+            0.16
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0467,
+            0.0
+          ],
+          "pelvis_z_m": 0.755,
+          "left_foot_z_m": 0.0299,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.71,
+          "joint_rad": [
+            0.29785,
+            -0.29785,
+            0.35547,
+            0.54453,
+            0.27988,
+            0.16012
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0483,
+            0.0
+          ],
+          "pelvis_z_m": 0.7549,
+          "left_foot_z_m": 0.0298,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.74,
+          "joint_rad": [
+            0.28186,
+            -0.28186,
+            0.34329,
+            0.55671,
+            0.27953,
+            0.16047
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0498,
+            0.0
+          ],
+          "pelvis_z_m": 0.7547,
+          "left_foot_z_m": 0.0295,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.77,
+          "joint_rad": [
+            0.26399,
+            -0.26399,
+            0.33181,
+            0.56819,
+            0.27894,
+            0.16106
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0513,
+            0.0
+          ],
+          "pelvis_z_m": 0.7545,
+          "left_foot_z_m": 0.0291,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.8,
+          "joint_rad": [
+            0.24436,
+            -0.24436,
+            0.32113,
+            0.57887,
+            0.27811,
+            0.16189
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0528,
+            0.0
+          ],
+          "pelvis_z_m": 0.7543,
+          "left_foot_z_m": 0.0285,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.82,
+          "joint_rad": [
+            0.2231,
+            -0.2231,
+            0.31131,
+            0.58869,
+            0.27706,
+            0.16294
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0542,
+            0.0
+          ],
+          "pelvis_z_m": 0.7539,
+          "left_foot_z_m": 0.0279,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.85,
+          "joint_rad": [
+            0.20035,
+            -0.20035,
+            0.30241,
+            0.59759,
+            0.27579,
+            0.16421
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0556,
+            0.0
+          ],
+          "pelvis_z_m": 0.7536,
+          "left_foot_z_m": 0.0271,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.87,
+          "joint_rad": [
+            0.17627,
+            -0.17627,
+            0.29449,
+            0.60551,
+            0.27429,
+            0.16571
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0569,
+            0.0
+          ],
+          "pelvis_z_m": 0.7531,
+          "left_foot_z_m": 0.0263,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.89,
+          "joint_rad": [
+            0.15101,
+            -0.15101,
+            0.28762,
+            0.61238,
+            0.27258,
+            0.16742
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0583,
+            0.0
+          ],
+          "pelvis_z_m": 0.7527,
+          "left_foot_z_m": 0.0253,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.91,
+          "joint_rad": [
+            0.12474,
+            -0.12474,
+            0.28182,
+            0.61818,
+            0.27066,
+            0.16934
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0596,
+            0.0
+          ],
+          "pelvis_z_m": 0.7521,
+          "left_foot_z_m": 0.0243,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.93,
+          "joint_rad": [
+            0.09765,
+            -0.09765,
+            0.27715,
+            0.62285,
+            0.26854,
+            0.17146
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0608,
+            0.0
+          ],
+          "pelvis_z_m": 0.7516,
+          "left_foot_z_m": 0.0231,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.94,
+          "joint_rad": [
+            0.0699,
+            -0.0699,
+            0.27363,
+            0.62637,
+            0.26623,
+            0.17377
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0621,
+            0.0
+          ],
+          "pelvis_z_m": 0.7509,
+          "left_foot_z_m": 0.0219,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.96,
+          "joint_rad": [
+            0.04168,
+            -0.04168,
+            0.27128,
+            0.62872,
+            0.26374,
+            0.17626
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0633,
+            0.0
+          ],
+          "pelvis_z_m": 0.7503,
+          "left_foot_z_m": 0.0205,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.97,
+          "joint_rad": [
+            0.01319,
+            -0.01319,
+            0.27013,
+            0.62987,
+            0.26107,
+            0.17893
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0644,
+            0.0
+          ],
+          "pelvis_z_m": 0.7496,
+          "left_foot_z_m": 0.0191,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.98,
+          "joint_rad": [
+            -0.01539,
+            0.01539,
+            0.27017,
+            0.62983,
+            0.25825,
+            0.18175
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0655,
+            0.0
+          ],
+          "pelvis_z_m": 0.7488,
+          "left_foot_z_m": 0.0176,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.04387,
+            0.04387,
+            0.27142,
+            0.62858,
+            0.25527,
+            0.18473
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0666,
+            0.0
+          ],
+          "pelvis_z_m": 0.748,
+          "left_foot_z_m": 0.0161,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.07205,
+            0.07205,
+            0.27386,
+            0.62614,
+            0.25215,
+            0.18785
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0677,
+            0.0
+          ],
+          "pelvis_z_m": 0.7472,
+          "left_foot_z_m": 0.0145,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.09976,
+            0.09976,
+            0.27747,
+            0.62253,
+            0.24891,
+            0.19109
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0687,
+            0.0
+          ],
+          "pelvis_z_m": 0.7464,
+          "left_foot_z_m": 0.0128,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.1268,
+            0.1268,
+            0.28223,
+            0.61777,
+            0.24555,
+            0.19445
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0696,
+            0.0
+          ],
+          "pelvis_z_m": 0.7455,
+          "left_foot_z_m": 0.011,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.15299,
+            0.15299,
+            0.28811,
+            0.61189,
+            0.24209,
+            0.19791
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0706,
+            0.0
+          ],
+          "pelvis_z_m": 0.7446,
+          "left_foot_z_m": 0.0093,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.17816,
+            0.17816,
+            0.29507,
+            0.60493,
+            0.23854,
+            0.20146
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0714,
+            0.0
+          ],
+          "pelvis_z_m": 0.7437,
+          "left_foot_z_m": 0.0075,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.20215,
+            0.20215,
+            0.30306,
+            0.59694,
+            0.23492,
+            0.20508
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0723,
+            0.0
+          ],
+          "pelvis_z_m": 0.7428,
+          "left_foot_z_m": 0.0056,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.22479,
+            0.22479,
+            0.31203,
+            0.58797,
+            0.23124,
+            0.20876
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0731,
+            0.0
+          ],
+          "pelvis_z_m": 0.7419,
+          "left_foot_z_m": 0.0038,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.98,
+          "joint_rad": [
+            -0.24593,
+            0.24593,
+            0.32192,
+            0.57808,
+            0.22752,
+            0.21248
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0738,
+            0.0
+          ],
+          "pelvis_z_m": 0.7409,
+          "left_foot_z_m": 0.0019,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.97,
+          "joint_rad": [
+            -0.26543,
+            0.26543,
+            0.33267,
+            0.56733,
+            0.22377,
+            0.21623
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0746,
+            0.0
+          ],
+          "pelvis_z_m": 0.74,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.96,
+          "joint_rad": [
+            -0.28316,
+            0.28316,
+            0.3442,
+            0.5558,
+            0.22,
+            0.22
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0752,
+            0.0
+          ],
+          "pelvis_z_m": 0.7391,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0019,
+          "torso_tilt_deg": 4.95,
+          "joint_rad": [
+            -0.299,
+            0.299,
+            0.35643,
+            0.54357,
+            0.21623,
+            0.22377
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0759,
+            0.0
+          ],
+          "pelvis_z_m": 0.7381,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0038,
+          "torso_tilt_deg": 4.93,
+          "joint_rad": [
+            -0.31284,
+            0.31284,
+            0.36929,
+            0.53071,
+            0.21248,
+            0.22752
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0765,
+            0.0
+          ],
+          "pelvis_z_m": 0.7372,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0056,
+          "torso_tilt_deg": 4.92,
+          "joint_rad": [
+            -0.32461,
+            0.32461,
+            0.38269,
+            0.51731,
+            0.20876,
+            0.23124
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.077,
+            0.0
+          ],
+          "pelvis_z_m": 0.7363,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0075,
+          "torso_tilt_deg": 4.9,
+          "joint_rad": [
+            -0.3342,
+            0.3342,
+            0.39653,
+            0.50347,
+            0.20508,
+            0.23492
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0775,
+            0.0
+          ],
+          "pelvis_z_m": 0.7354,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0093,
+          "torso_tilt_deg": 4.88,
+          "joint_rad": [
+            -0.34157,
+            0.34157,
+            0.41073,
+            0.48927,
+            0.20146,
+            0.23854
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.078,
+            0.0
+          ],
+          "pelvis_z_m": 0.7345,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.011,
+          "torso_tilt_deg": 4.85,
+          "joint_rad": [
+            -0.34666,
+            0.34666,
+            0.4252,
+            0.4748,
+            0.19791,
+            0.24209
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0784,
+            0.0
+          ],
+          "pelvis_z_m": 0.7336,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0128,
+          "torso_tilt_deg": 4.83,
+          "joint_rad": [
+            -0.34944,
+            0.34944,
+            0.43983,
+            0.46017,
+            0.19445,
+            0.24555
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.0787,
+            0.0
+          ],
+          "pelvis_z_m": 0.7328,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0145,
+          "torso_tilt_deg": 4.8,
+          "joint_rad": [
+            -0.34989,
+            0.34989,
+            0.45452,
+            0.44548,
+            0.19109,
+            0.24891
+          ]
+        },
+        {
+          "root_xy_m": [
+            0.079,
+            0.0
+          ],
+          "pelvis_z_m": 0.732,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0161,
+          "torso_tilt_deg": 4.78,
+          "joint_rad": [
+            -0.34801,
+            0.34801,
+            0.46919,
+            0.43081,
+            0.18785,
+            0.25215
+          ]
+        }
+      ]
+    },
+    {
+      "robot_id": "g1_wing",
+      "platform": "Unitree_G1_29DoF",
+      "seams": [
+        {
+          "seam_id": "wing_s01",
+          "frame_index": 20,
+          "from_phrase": "taichi_open_stance",
+          "to_phrase": "single_leg_cloud_hands"
+        },
+        {
+          "seam_id": "wing_s02",
+          "frame_index": 40,
+          "from_phrase": "single_leg_cloud_hands",
+          "to_phrase": "closing_salute"
+        }
+      ],
+      "frames": [
+        {
+          "root_xy_m": [
+            1.2,
+            0.0
+          ],
+          "pelvis_z_m": 0.74,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.5,
+          "joint_rad": [
+            0.08659,
+            -0.08659,
+            0.6244,
+            0.2756,
+            0.22,
+            0.22
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2019,
+            0.0
+          ],
+          "pelvis_z_m": 0.7409,
+          "left_foot_z_m": 0.0019,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.55,
+          "joint_rad": [
+            0.11397,
+            -0.11397,
+            0.62019,
+            0.27981,
+            0.22377,
+            0.21623
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2038,
+            0.0
+          ],
+          "pelvis_z_m": 0.7419,
+          "left_foot_z_m": 0.0038,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.61,
+          "joint_rad": [
+            0.14059,
+            -0.14059,
+            0.61484,
+            0.28516,
+            0.22752,
+            0.21248
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2058,
+            0.0
+          ],
+          "pelvis_z_m": 0.7428,
+          "left_foot_z_m": 0.0056,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.66,
+          "joint_rad": [
+            0.16627,
+            -0.16627,
+            0.60839,
+            0.29161,
+            0.23124,
+            0.20876
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2077,
+            0.0
+          ],
+          "pelvis_z_m": 0.7437,
+          "left_foot_z_m": 0.0075,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.72,
+          "joint_rad": [
+            0.19085,
+            -0.19085,
+            0.60089,
+            0.29911,
+            0.23492,
+            0.20508
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2096,
+            0.0
+          ],
+          "pelvis_z_m": 0.7446,
+          "left_foot_z_m": 0.0093,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.77,
+          "joint_rad": [
+            0.21415,
+            -0.21415,
+            0.59237,
+            0.30763,
+            0.23854,
+            0.20146
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2115,
+            0.0
+          ],
+          "pelvis_z_m": 0.7455,
+          "left_foot_z_m": 0.011,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.82,
+          "joint_rad": [
+            0.23602,
+            -0.23602,
+            0.58291,
+            0.31709,
+            0.24209,
+            0.19791
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2134,
+            0.0
+          ],
+          "pelvis_z_m": 0.7464,
+          "left_foot_z_m": 0.0128,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.87,
+          "joint_rad": [
+            0.25632,
+            -0.25632,
+            0.57257,
+            0.32743,
+            0.24555,
+            0.19445
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2153,
+            0.0
+          ],
+          "pelvis_z_m": 0.7472,
+          "left_foot_z_m": 0.0145,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.93,
+          "joint_rad": [
+            0.27491,
+            -0.27491,
+            0.5614,
+            0.3386,
+            0.24891,
+            0.19109
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2171,
+            0.0
+          ],
+          "pelvis_z_m": 0.748,
+          "left_foot_z_m": 0.0161,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 3.98,
+          "joint_rad": [
+            0.29167,
+            -0.29167,
+            0.5495,
+            0.3505,
+            0.25215,
+            0.18785
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.219,
+            0.0
+          ],
+          "pelvis_z_m": 0.7488,
+          "left_foot_z_m": 0.0176,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.03,
+          "joint_rad": [
+            0.30648,
+            -0.30648,
+            0.53692,
+            0.36308,
+            0.25527,
+            0.18473
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2209,
+            0.0
+          ],
+          "pelvis_z_m": 0.7496,
+          "left_foot_z_m": 0.0191,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.08,
+          "joint_rad": [
+            0.31925,
+            -0.31925,
+            0.52377,
+            0.37623,
+            0.25825,
+            0.18175
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2227,
+            0.0
+          ],
+          "pelvis_z_m": 0.7503,
+          "left_foot_z_m": 0.0205,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.13,
+          "joint_rad": [
+            0.32989,
+            -0.32989,
+            0.51013,
+            0.38987,
+            0.26107,
+            0.17893
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2246,
+            0.0
+          ],
+          "pelvis_z_m": 0.7509,
+          "left_foot_z_m": 0.0219,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.18,
+          "joint_rad": [
+            0.33833,
+            -0.33833,
+            0.49609,
+            0.40391,
+            0.26374,
+            0.17626
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2264,
+            0.0
+          ],
+          "pelvis_z_m": 0.7516,
+          "left_foot_z_m": 0.0231,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.22,
+          "joint_rad": [
+            0.34452,
+            -0.34452,
+            0.48174,
+            0.41826,
+            0.26623,
+            0.17377
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2282,
+            0.0
+          ],
+          "pelvis_z_m": 0.7521,
+          "left_foot_z_m": 0.0243,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.27,
+          "joint_rad": [
+            0.3484,
+            -0.3484,
+            0.46718,
+            0.43282,
+            0.26854,
+            0.17146
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.23,
+            0.0
+          ],
+          "pelvis_z_m": 0.7527,
+          "left_foot_z_m": 0.0253,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.32,
+          "joint_rad": [
+            0.34997,
+            -0.34997,
+            0.4525,
+            0.4475,
+            0.27066,
+            0.16934
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2317,
+            0.0
+          ],
+          "pelvis_z_m": 0.7531,
+          "left_foot_z_m": 0.0263,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.36,
+          "joint_rad": [
+            0.3492,
+            -0.3492,
+            0.43781,
+            0.46219,
+            0.27258,
+            0.16742
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2335,
+            0.0
+          ],
+          "pelvis_z_m": 0.7536,
+          "left_foot_z_m": 0.0271,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.41,
+          "joint_rad": [
+            0.3461,
+            -0.3461,
+            0.4232,
+            0.4768,
+            0.27429,
+            0.16571
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2352,
+            0.0
+          ],
+          "pelvis_z_m": 0.7539,
+          "left_foot_z_m": 0.0279,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.45,
+          "joint_rad": [
+            0.34069,
+            -0.34069,
+            0.40876,
+            0.49124,
+            0.27579,
+            0.16421
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2369,
+            0.0
+          ],
+          "pelvis_z_m": 0.7543,
+          "left_foot_z_m": 0.0285,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.49,
+          "joint_rad": [
+            0.33301,
+            -0.33301,
+            0.3946,
+            0.5054,
+            0.27706,
+            0.16294
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2386,
+            0.0
+          ],
+          "pelvis_z_m": 0.7545,
+          "left_foot_z_m": 0.0291,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.53,
+          "joint_rad": [
+            0.32311,
+            -0.32311,
+            0.38082,
+            0.51918,
+            0.27811,
+            0.16189
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2403,
+            0.0
+          ],
+          "pelvis_z_m": 0.7547,
+          "left_foot_z_m": 0.0295,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.57,
+          "joint_rad": [
+            0.31106,
+            -0.31106,
+            0.36749,
+            0.53251,
+            0.27894,
+            0.16106
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.242,
+            0.0
+          ],
+          "pelvis_z_m": 0.7549,
+          "left_foot_z_m": 0.0298,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.6,
+          "joint_rad": [
+            0.29693,
+            -0.29693,
+            0.35471,
+            0.54529,
+            0.27953,
+            0.16047
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2436,
+            0.0
+          ],
+          "pelvis_z_m": 0.755,
+          "left_foot_z_m": 0.0299,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.64,
+          "joint_rad": [
+            0.28083,
+            -0.28083,
+            0.34257,
+            0.55743,
+            0.27988,
+            0.16012
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2452,
+            0.0
+          ],
+          "pelvis_z_m": 0.755,
+          "left_foot_z_m": 0.03,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.67,
+          "joint_rad": [
+            0.26285,
+            -0.26285,
+            0.33114,
+            0.56886,
+            0.28,
+            0.16
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2467,
+            0.0
+          ],
+          "pelvis_z_m": 0.755,
+          "left_foot_z_m": 0.0299,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.71,
+          "joint_rad": [
+            0.24311,
+            -0.24311,
+            0.32051,
+            0.57949,
+            0.27988,
+            0.16012
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2483,
+            0.0
+          ],
+          "pelvis_z_m": 0.7549,
+          "left_foot_z_m": 0.0298,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.74,
+          "joint_rad": [
+            0.22176,
+            -0.22176,
+            0.31074,
+            0.58926,
+            0.27953,
+            0.16047
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2498,
+            0.0
+          ],
+          "pelvis_z_m": 0.7547,
+          "left_foot_z_m": 0.0295,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.77,
+          "joint_rad": [
+            0.19893,
+            -0.19893,
+            0.3019,
+            0.5981,
+            0.27894,
+            0.16106
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2513,
+            0.0
+          ],
+          "pelvis_z_m": 0.7545,
+          "left_foot_z_m": 0.0291,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.8,
+          "joint_rad": [
+            0.17477,
+            -0.17477,
+            0.29405,
+            0.60595,
+            0.27811,
+            0.16189
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2528,
+            0.0
+          ],
+          "pelvis_z_m": 0.7543,
+          "left_foot_z_m": 0.0285,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.82,
+          "joint_rad": [
+            0.14944,
+            -0.14944,
+            0.28723,
+            0.61277,
+            0.27706,
+            0.16294
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2542,
+            0.0
+          ],
+          "pelvis_z_m": 0.7539,
+          "left_foot_z_m": 0.0279,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.85,
+          "joint_rad": [
+            0.12312,
+            -0.12312,
+            0.2815,
+            0.6185,
+            0.27579,
+            0.16421
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2556,
+            0.0
+          ],
+          "pelvis_z_m": 0.7536,
+          "left_foot_z_m": 0.0271,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.87,
+          "joint_rad": [
+            0.09598,
+            -0.09598,
+            0.2769,
+            0.6231,
+            0.27429,
+            0.16571
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2569,
+            0.0
+          ],
+          "pelvis_z_m": 0.7531,
+          "left_foot_z_m": 0.0263,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.89,
+          "joint_rad": [
+            0.0682,
+            -0.0682,
+            0.27345,
+            0.62655,
+            0.27258,
+            0.16742
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2583,
+            0.0
+          ],
+          "pelvis_z_m": 0.7527,
+          "left_foot_z_m": 0.0253,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.91,
+          "joint_rad": [
+            0.03996,
+            -0.03996,
+            0.27118,
+            0.62882,
+            0.27066,
+            0.16934
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2596,
+            0.0
+          ],
+          "pelvis_z_m": 0.7521,
+          "left_foot_z_m": 0.0243,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.93,
+          "joint_rad": [
+            0.01146,
+            -0.01146,
+            0.2701,
+            0.6299,
+            0.26854,
+            0.17146
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2608,
+            0.0
+          ],
+          "pelvis_z_m": 0.7516,
+          "left_foot_z_m": 0.0231,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.94,
+          "joint_rad": [
+            -0.01712,
+            0.01712,
+            0.27022,
+            0.62978,
+            0.26623,
+            0.17377
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2621,
+            0.0
+          ],
+          "pelvis_z_m": 0.7509,
+          "left_foot_z_m": 0.0219,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.96,
+          "joint_rad": [
+            -0.04559,
+            0.04559,
+            0.27153,
+            0.62847,
+            0.26374,
+            0.17626
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2633,
+            0.0
+          ],
+          "pelvis_z_m": 0.7503,
+          "left_foot_z_m": 0.0205,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.97,
+          "joint_rad": [
+            -0.07375,
+            0.07375,
+            0.27404,
+            0.62596,
+            0.26107,
+            0.17893
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2644,
+            0.0
+          ],
+          "pelvis_z_m": 0.7496,
+          "left_foot_z_m": 0.0191,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.98,
+          "joint_rad": [
+            -0.10142,
+            0.10142,
+            0.27772,
+            0.62228,
+            0.25825,
+            0.18175
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2655,
+            0.0
+          ],
+          "pelvis_z_m": 0.7488,
+          "left_foot_z_m": 0.0176,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.12841,
+            0.12841,
+            0.28255,
+            0.61745,
+            0.25527,
+            0.18473
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2666,
+            0.0
+          ],
+          "pelvis_z_m": 0.748,
+          "left_foot_z_m": 0.0161,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.15455,
+            0.15455,
+            0.2885,
+            0.6115,
+            0.25215,
+            0.18785
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2677,
+            0.0
+          ],
+          "pelvis_z_m": 0.7472,
+          "left_foot_z_m": 0.0145,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.17966,
+            0.17966,
+            0.29552,
+            0.60448,
+            0.24891,
+            0.19109
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2687,
+            0.0
+          ],
+          "pelvis_z_m": 0.7464,
+          "left_foot_z_m": 0.0128,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.20356,
+            0.20356,
+            0.30358,
+            0.59642,
+            0.24555,
+            0.19445
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2696,
+            0.0
+          ],
+          "pelvis_z_m": 0.7455,
+          "left_foot_z_m": 0.011,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.22612,
+            0.22612,
+            0.31261,
+            0.58739,
+            0.24209,
+            0.19791
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2706,
+            0.0
+          ],
+          "pelvis_z_m": 0.7446,
+          "left_foot_z_m": 0.0093,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 5.0,
+          "joint_rad": [
+            -0.24716,
+            0.24716,
+            0.32255,
+            0.57745,
+            0.23854,
+            0.20146
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2714,
+            0.0
+          ],
+          "pelvis_z_m": 0.7437,
+          "left_foot_z_m": 0.0075,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.26655,
+            0.26655,
+            0.33335,
+            0.56665,
+            0.23492,
+            0.20508
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2723,
+            0.0
+          ],
+          "pelvis_z_m": 0.7428,
+          "left_foot_z_m": 0.0056,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.99,
+          "joint_rad": [
+            -0.28417,
+            0.28417,
+            0.34492,
+            0.55508,
+            0.23124,
+            0.20876
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2731,
+            0.0
+          ],
+          "pelvis_z_m": 0.7419,
+          "left_foot_z_m": 0.0038,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.98,
+          "joint_rad": [
+            -0.2999,
+            0.2999,
+            0.3572,
+            0.5428,
+            0.22752,
+            0.21248
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2738,
+            0.0
+          ],
+          "pelvis_z_m": 0.7409,
+          "left_foot_z_m": 0.0019,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.97,
+          "joint_rad": [
+            -0.31362,
+            0.31362,
+            0.37009,
+            0.52991,
+            0.22377,
+            0.21623
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2746,
+            0.0
+          ],
+          "pelvis_z_m": 0.74,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0,
+          "torso_tilt_deg": 4.96,
+          "joint_rad": [
+            -0.32525,
+            0.32525,
+            0.38352,
+            0.51648,
+            0.22,
+            0.22
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2752,
+            0.0
+          ],
+          "pelvis_z_m": 0.7391,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0019,
+          "torso_tilt_deg": 4.95,
+          "joint_rad": [
+            -0.33471,
+            0.33471,
+            0.39738,
+            0.50262,
+            0.21623,
+            0.22377
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2759,
+            0.0
+          ],
+          "pelvis_z_m": 0.7381,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0038,
+          "torso_tilt_deg": 4.93,
+          "joint_rad": [
+            -0.34195,
+            0.34195,
+            0.41161,
+            0.48839,
+            0.21248,
+            0.22752
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2765,
+            0.0
+          ],
+          "pelvis_z_m": 0.7372,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0056,
+          "torso_tilt_deg": 4.92,
+          "joint_rad": [
+            -0.3469,
+            0.3469,
+            0.42608,
+            0.47392,
+            0.20876,
+            0.23124
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.277,
+            0.0
+          ],
+          "pelvis_z_m": 0.7363,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0075,
+          "torso_tilt_deg": 4.9,
+          "joint_rad": [
+            -0.34953,
+            0.34953,
+            0.44072,
+            0.45928,
+            0.20508,
+            0.23492
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2775,
+            0.0
+          ],
+          "pelvis_z_m": 0.7354,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0093,
+          "torso_tilt_deg": 4.88,
+          "joint_rad": [
+            -0.34984,
+            0.34984,
+            0.45542,
+            0.44458,
+            0.20146,
+            0.23854
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.278,
+            0.0
+          ],
+          "pelvis_z_m": 0.7345,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.011,
+          "torso_tilt_deg": 4.85,
+          "joint_rad": [
+            -0.34782,
+            0.34782,
+            0.47008,
+            0.42992,
+            0.19791,
+            0.24209
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2784,
+            0.0
+          ],
+          "pelvis_z_m": 0.7336,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0128,
+          "torso_tilt_deg": 4.83,
+          "joint_rad": [
+            -0.34347,
+            0.34347,
+            0.4846,
+            0.4154,
+            0.19445,
+            0.24555
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.2787,
+            0.0
+          ],
+          "pelvis_z_m": 0.7328,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0145,
+          "torso_tilt_deg": 4.8,
+          "joint_rad": [
+            -0.33684,
+            0.33684,
+            0.4989,
+            0.4011,
+            0.19109,
+            0.24891
+          ]
+        },
+        {
+          "root_xy_m": [
+            1.279,
+            0.0
+          ],
+          "pelvis_z_m": 0.732,
+          "left_foot_z_m": 0.0,
+          "right_foot_z_m": 0.0161,
+          "torso_tilt_deg": 4.78,
+          "joint_rad": [
+            -0.32796,
+            0.32796,
+            0.51287,
+            0.38713,
+            0.18785,
+            0.25215
+          ]
+        }
+      ]
+    }
+  ]
+}

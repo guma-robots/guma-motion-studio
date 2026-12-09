@@ -11,11 +11,13 @@
   <img src="https://img.shields.io/badge/Platform-Unitree_G1_(29--DoF)-0F172A?style=flat-square" alt="Platform Unitree G1 29-DoF">
   <img src="https://img.shields.io/badge/Control_Rate-50_Hz_Closed--Loop-2563EB?style=flat-square" alt="50 Hz Closed-Loop">
   <img src="https://img.shields.io/badge/Motion_Bank-140%2C966_Clips-0D9488?style=flat-square" alt="140,966 Clips">
+  <img src="https://img.shields.io/badge/Open_CLI-audit__seam__continuity.py_(18_Tests)-0284C7?style=flat-square" alt="Open CLI 18 Tests">
   <img src="https://img.shields.io/badge/Core_Engine-Coming_Soon-D97706?style=flat-square" alt="Core Engine Coming Soon">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_(Docs)-475569?style=flat-square" alt="Apache-2.0 Docs"></a>
 </p>
 
 <p>
+  <a href="#open-standard-cli-1-second-seam--anti-jitter-audit"><strong>Quickstart CLI</strong></a> ·
   <a href="#abstract"><strong>Abstract</strong></a> ·
   <a href="#method"><strong>Method</strong></a> ·
   <a href="#system-comparison"><strong>Comparison</strong></a> ·
@@ -26,13 +28,41 @@
 
 <p>
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_orchestration.gif" width="100%" alt="GUMA Motion Studio Multi-Scenario Orchestration, Neural Seam Stitching, and 50 Hz Anti-Jitter Demo">
+  </a>
+  <br>
+  <sub><em>Multi-robot <code>MotionBricks M1 (~19 ms/seam)</code> orchestration timeline, 50 Hz <code>SONIC v1.1</code> physics anti-jitter repair, and real Unitree G1 single-leg Tai Chi balance &mdash; <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">click to watch the full 1080p film (34 s, MP4)</a></strong>.</em></sub>
+</p>
+
+<p>
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
     <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio System Architecture">
   </a>
   <br>
-  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, MotionBricks M1 neural transition synthesis (~19 ms/seam), and 50 Hz SONIC v1.1 / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution. <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch the 1080p Multi-Scenario Orchestration &amp; Anti-Jitter Overview Film (34 s, MP4)</a></strong>.</em></sub>
+  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, MotionBricks M1 neural transition synthesis (~19 ms/seam), and 50 Hz SONIC v1.1 / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution.</em></sub>
 </p>
 
 </div>
+
+---
+
+## Open-Standard CLI (1-Second Seam &amp; Anti-Jitter Audit)
+
+Audit any **`perf_program/v1`** 50 Hz robot trajectory JSON for clip-to-clip joint angular velocity/acceleration spikes, 3rd-derivative jerk/jitter RMS, pelvis height (`>= 0.55 m`), foot-ground penetration, sustained tilt damping (`>= 60° / 0.30 s`), and multi-robot separation (`>= 0.45 m`) — pure Python `3.10+` standard library (`0` dependencies):
+
+```bash
+git clone https://github.com/guma-robots/guma-motion-studio.git && cd guma-motion-studio
+
+# 1. Audit the sample 2-robot 50 Hz Tai Chi trajectory (JSON, Markdown, or standalone HTML)
+python3 tools/audit_seam_continuity.py examples/sample_perf_program.json
+python3 tools/audit_seam_continuity.py examples/sample_perf_program.json --format markdown
+python3 tools/audit_seam_continuity.py examples/sample_perf_program.json --export-html audit_report.html
+
+# 2. Run the full 18-test continuity & safety invariant suite
+python3 -IB -m unittest discover -s tests -v
+```
+
+> **Scope &amp; IP Boundary**: `tools/audit_seam_continuity.py` implements only public `perf_program/v1` / `seam_contract/v1` kinematic &amp; safety checks. Proprietary `MotionBricks M1` / `SONIC v1.1` neural checkpoints and orchestrator binaries are not distributed here.
 
 ---
 
