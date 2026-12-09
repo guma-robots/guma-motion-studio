@@ -25,9 +25,11 @@
 </p>
 
 <p>
-  <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio System Architecture">
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio System Architecture">
+  </a>
   <br>
-  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, MotionBricks M1 neural transition synthesis (~19 ms/seam), and 50 Hz SONIC v1.1 / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution.</em></sub>
+  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, MotionBricks M1 neural transition synthesis (~19 ms/seam), and 50 Hz SONIC v1.1 / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution. <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch the 1080p Multi-Scenario Orchestration &amp; Anti-Jitter Overview Film (34 s, MP4)</a></strong>.</em></sub>
 </p>
 
 </div>
@@ -118,6 +120,14 @@ Monocular video-to-motion retargeting and neural seam synthesis inevitably intro
 ## Hardware Demonstrations
 
 > Click any preview below to view the full **1080p** real-hardware / physics-verification recording.
+
+<p align="center">
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="94%" alt="GUMA Motion Studio Multi-Scenario Orchestration, MotionBricks M1 Seam Stitching and 50 Hz Physics Anti-Jitter Film">
+  </a><br>
+  <strong>System Overview Film: 7-Format Multi-Scenario Orchestration, MotionBricks M1 (~19 ms/seam) &amp; 50 Hz SONIC v1.1 Anti-Jitter (1080p)</strong><br>
+  <sub>End-to-end hardware &amp; closed-loop physics verification walkthrough (<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch 1080p MP4 · 34 s</a>)</sub>
+</p>
 
 <table>
   <tr>

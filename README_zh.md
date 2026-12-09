@@ -25,9 +25,11 @@
 </p>
 
 <p>
-  <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio 系统架构图">
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio 系统架构图">
+  </a>
   <br>
-  <sub><em>图 1：GUMA Motion Studio 端到端系统架构 —— 从多场景意图/音频解析与集群关系规划，经确定性接缝契约认证与 MotionBricks M1 神经接缝合成（~19 ms/seam），到 50 Hz SONIC v1.1 / MuJoCo 闭环物理防抖与平衡修复后导出分机同步执行。</em></sub>
+  <sub><em>图 1：GUMA Motion Studio 端到端系统架构 —— 从多场景意图/音频解析与集群关系规划，经确定性接缝契约认证与 MotionBricks M1 神经接缝合成（~19 ms/seam），到 50 Hz SONIC v1.1 / MuJoCo 闭环物理防抖与平衡修复后导出分机同步执行。<strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">观看 1080P 多场景编排与 50 Hz 物理防抖总览实拍片（34 s MP4）</a></strong>。</em></sub>
 </p>
 
 </div>
@@ -116,6 +118,14 @@
 ## 多场景真机演示
 
 > 点击下方任意预览动图即可观看完整 **1080P** 真机与物理验证视频。
+
+<p align="center">
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="94%" alt="GUMA Motion Studio 7 场景多机编排与 50 Hz 物理防抖实拍总览">
+  </a><br>
+  <strong>系统总览片：7 场景多机编排 · MotionBricks M1 无痕拼接（~19 ms/seam）· 50 Hz SONIC v1.1 防抖修复（1080P）</strong><br>
+  <sub>端到端闭环物理验证与多场景真机执行实录（<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">观看 1080P MP4 · 34 s</a>）</sub>
+</p>
 
 <table>
   <tr>
