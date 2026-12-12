@@ -12,7 +12,8 @@
   <img src="https://img.shields.io/badge/Control_Rate-50_Hz_Closed--Loop-2563EB?style=flat-square" alt="50 Hz Closed-Loop">
   <img src="https://img.shields.io/badge/Motion_Bank-140%2C966_Clips-0D9488?style=flat-square" alt="140,966 Clips">
   <img src="https://img.shields.io/badge/Open_CLI-audit__seam__continuity.py_(18_Tests)-0284C7?style=flat-square" alt="Open CLI 18 Tests">
-  <a href="https://www.lllrobots.com/studio-demo/"><img src="https://img.shields.io/badge/3D_Sandbox-No_Login_Live-0D9488?style=flat-square" alt="3D Sandbox Live"></a>
+  <a href="https://www.lllrobots.com/motion-demo/"><img src="https://img.shields.io/badge/Motion_Sandbox-8_Scenes_Live-0D9488?style=flat-square" alt="8-Scene Motion Sandbox Live"></a>
+  <a href="https://www.lllrobots.com/studio-demo/"><img src="https://img.shields.io/badge/3D_Studio_Sandbox-No_Login_Live-0284C7?style=flat-square" alt="3D Studio Sandbox Live"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_(Docs)-475569?style=flat-square" alt="Apache-2.0 Docs"></a>
 </p>
 
@@ -21,8 +22,9 @@
   <a href="#open-standard-cli-1-second-seam--anti-jitter-audit"><strong>Quickstart CLI</strong></a> ·
   <a href="#system-architecture"><strong>Architecture</strong></a> ·
   <a href="#method"><strong>Method</strong></a> ·
+  <a href="https://www.lllrobots.com/motion-demo/"><strong>8-Scene Motion Sandbox</strong></a> ·
+  <a href="https://www.lllrobots.com/studio-demo/"><strong>3D Studio Sandbox</strong></a> ·
   <a href="https://www.lllrobots.com/en/motion-studio.html"><strong>Product Portal</strong></a> ·
-  <a href="https://www.lllrobots.com/studio-demo/"><strong>3D Sandbox</strong></a> ·
   <a href="#citation"><strong>Citation</strong></a>
 </p>
 
@@ -32,7 +34,7 @@
 
 ## Live Choreography Workflow Animations
 
-Explore full **GUMA Motion Studio** staging and physics pre-screening at **[`https://www.lllrobots.com/en/motion-studio.html`](https://www.lllrobots.com/en/motion-studio.html)** and test spatial fleet scheduling live without login in our **[Interactive 3D Virtual Sandbox (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)** *(dedicated browser `/motion-demo/` 8-scene stage player releasing in `site-v6.22`)*.
+Test all **8 pre-baked 50 Hz choreography scenarios live without login** in our **[Interactive Motion Studio Sandbox (`https://www.lllrobots.com/motion-demo/`)](https://www.lllrobots.com/motion-demo/)** alongside our 3D spatial showroom sandbox at **[`https://www.lllrobots.com/studio-demo/`](https://www.lllrobots.com/studio-demo/)** and full specs at [`https://www.lllrobots.com/en/motion-studio.html`](https://www.lllrobots.com/en/motion-studio.html).
 
 <table>
   <tr>

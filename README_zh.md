@@ -12,7 +12,8 @@
   <img src="https://img.shields.io/badge/Control_Rate-50_Hz_Closed--Loop-2563EB?style=flat-square" alt="50 Hz 闭环控制">
   <img src="https://img.shields.io/badge/Motion_Bank-140%2C966_Clips-0D9488?style=flat-square" alt="140,966 动作库">
   <img src="https://img.shields.io/badge/开放工具-audit__seam__continuity.py（18_单测）-0284C7?style=flat-square" alt="开放接缝防抖审计工具">
-  <a href="https://www.lllrobots.com/studio-demo/"><img src="https://img.shields.io/badge/在线3D沙盒-免登录直连-0D9488?style=flat-square" alt="在线 3D 沙盒"></a>
+  <a href="https://www.lllrobots.com/motion-demo/"><img src="https://img.shields.io/badge/8场景动作沙盒-免登录直连-0D9488?style=flat-square" alt="8 场景动作沙盒"></a>
+  <a href="https://www.lllrobots.com/studio-demo/"><img src="https://img.shields.io/badge/3D空间沙盒-免登录直连-0284C7?style=flat-square" alt="在线 3D 沙盒"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_(Docs)-475569?style=flat-square" alt="Apache-2.0 文档协议"></a>
 </p>
 
@@ -21,8 +22,9 @@
   <a href="#1-秒运行开放接缝连续性与防抖审计工具零依赖"><strong>1 秒快速验证</strong></a> ·
   <a href="#系统架构"><strong>系统架构</strong></a> ·
   <a href="#核心方法"><strong>核心方法</strong></a> ·
-  <a href="https://www.lllrobots.com/motion-studio.html"><strong>中文产品页</strong></a> ·
-  <a href="https://www.lllrobots.com/studio-demo/"><strong>在线 3D 沙盒</strong></a>
+  <a href="https://www.lllrobots.com/motion-demo/"><strong>8 场景动作沙盒</strong></a> ·
+  <a href="https://www.lllrobots.com/studio-demo/"><strong>3D 空间沙盒</strong></a> ·
+  <a href="https://www.lllrobots.com/motion-studio.html"><strong>中文产品页</strong></a>
 </p>
 
 </div>
@@ -31,7 +33,7 @@
 
 ## 编舞操作与仿真过程动图实录
 
-欢迎查阅 **[GUMA Motion Studio 中文产品页 (`https://www.lllrobots.com/motion-studio.html`)](https://www.lllrobots.com/motion-studio.html)**，或免登录直接进入 **[在线 3D 虚拟空间沙盒 (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)** 体验多机排程与安全围栏（浏览器 `/motion-demo/` 8 场景交互预演台将于 `site-v6.22` 正式上线）。
+无需登录即可直接打开 **[8 场景 50 Hz 在线交互预演沙盒 (`https://www.lllrobots.com/motion-demo/`)](https://www.lllrobots.com/motion-demo/)** 实时拖动多机编排时间轴与 29-DoF 物理监控，亦可搭配 **[3D 虚拟空间沙盒 (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)** 与 [中文产品页 (`https://www.lllrobots.com/motion-studio.html`)](https://www.lllrobots.com/motion-studio.html) 一同体验。
 
 <table>
   <tr>
