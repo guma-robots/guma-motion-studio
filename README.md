@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>GUMA Motion Studio</h1>
-<h3>Multi-Scenario Whole-Body Motion Orchestration, Neural Seam Stitching, and 50 Hz Physics Anti-Jitter Repair for Humanoid Fleets</h3>
+<h3>Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50 Hz Closed-Loop Stabilization for Humanoid Fleets</h3>
 
 <p>
   <strong>🌎 English</strong> | <a href="README_zh.md">🇨🇳 简体中文</a>
@@ -12,37 +12,77 @@
   <img src="https://img.shields.io/badge/Control_Rate-50_Hz_Closed--Loop-2563EB?style=flat-square" alt="50 Hz Closed-Loop">
   <img src="https://img.shields.io/badge/Motion_Bank-140%2C966_Clips-0D9488?style=flat-square" alt="140,966 Clips">
   <img src="https://img.shields.io/badge/Open_CLI-audit__seam__continuity.py_(18_Tests)-0284C7?style=flat-square" alt="Open CLI 18 Tests">
-  <img src="https://img.shields.io/badge/Core_Engine-Coming_Soon-D97706?style=flat-square" alt="Core Engine Coming Soon">
+  <a href="https://www.lllrobots.com/studio-demo/"><img src="https://img.shields.io/badge/3D_Sandbox-No_Login_Live-0D9488?style=flat-square" alt="3D Sandbox Live"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_(Docs)-475569?style=flat-square" alt="Apache-2.0 Docs"></a>
 </p>
 
 <p>
+  <a href="#live-choreography-workflow-animations"><strong>Live Workflow Animations</strong></a> ·
   <a href="#open-standard-cli-1-second-seam--anti-jitter-audit"><strong>Quickstart CLI</strong></a> ·
-  <a href="#abstract"><strong>Abstract</strong></a> ·
+  <a href="#system-architecture"><strong>Architecture</strong></a> ·
   <a href="#method"><strong>Method</strong></a> ·
-  <a href="#system-comparison"><strong>Comparison</strong></a> ·
-  <a href="#hardware-demonstrations"><strong>Demonstrations</strong></a> ·
-  <a href="#release-roadmap"><strong>Roadmap</strong></a> ·
+  <a href="https://www.lllrobots.com/en/motion-studio.html"><strong>Product Portal</strong></a> ·
+  <a href="https://www.lllrobots.com/studio-demo/"><strong>3D Sandbox</strong></a> ·
   <a href="#citation"><strong>Citation</strong></a>
 </p>
 
-<p>
-  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_orchestration.gif" width="100%" alt="GUMA Motion Studio Multi-Scenario Orchestration, Neural Seam Stitching, and 50 Hz Anti-Jitter Demo">
-  </a>
-  <br>
-  <sub><em>Multi-robot <code>MotionBricks M1 (~19 ms/seam)</code> orchestration timeline, 50 Hz <code>SONIC v1.1</code> physics anti-jitter repair, and real Unitree G1 single-leg Tai Chi balance &mdash; <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">click to watch the full 1080p film (34 s, MP4)</a></strong>.</em></sub>
-</p>
-
-<p>
-  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio System Architecture">
-  </a>
-  <br>
-  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, MotionBricks M1 neural transition synthesis (~19 ms/seam), and 50 Hz SONIC v1.1 / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution.</em></sub>
-</p>
-
 </div>
+
+---
+
+## Live Choreography Workflow Animations
+
+Explore full **GUMA Motion Studio** staging and physics pre-screening at **[`https://www.lllrobots.com/en/motion-studio.html`](https://www.lllrobots.com/en/motion-studio.html)** and test spatial fleet scheduling live without login in our **[Interactive 3D Virtual Sandbox (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)** *(dedicated browser `/motion-demo/` 8-scene stage player releasing in `site-v6.22`)*.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_ms_01_video_import_ai_extract.webp" width="100%" alt="Video Import and Real-Time AI Motion Extraction"><br>
+      <strong>1. Video Import &amp; Real-Time AI Motion Extraction</strong><br>
+      <sub>Monocular video ingestion → 29-DoF <code>Unitree G1</code> retargeting pipeline</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_ms_02_prompt_motion_physics.webp" width="100%" alt="Motion Primitive Generation and 50 Hz Physics Sim"><br>
+      <strong>2. GUMA Motion Primitive Engine &amp; 50 Hz Physics Sim</strong><br>
+      <sub><code>GUMA Physics Pre-Screening Engine</code> closed-loop balance pre-check</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_ms_03_multi_robot_formation.webp" width="100%" alt="4-Robot Formation Choreography and Collision Check"><br>
+      <strong>3. 4-Robot Formation Choreography &amp; Collision Gate</strong><br>
+      <sub>Parametric multi-robot staging with continuous <code>&gt;= 0.45 m</code> separation</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_ms_04_scifi_timeline_sync.webp" width="100%" alt="Timeline Primitive Stitching and Multi-Robot Sync"><br>
+      <strong>4. Timeline Primitive Stitching &amp; Multi-Robot Sync</strong><br>
+      <sub>~19 ms seamless transition synthesis with synchronized dialogue cues</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_ms_05_live_3g1_stage_show.webp" width="100%" alt="3-G1 Commercial Stage Synchronized Performance"><br>
+      <strong>5. 3-G1 Commercial Stage Synchronized Performance</strong><br>
+      <sub>Real <code>Unitree G1</code> fleet beat-locked choreography (zero dancing on H2)</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_ms_06_live_1v1_boxing_balance.webp" width="100%" alt="1v1 G1 Boxing High-Dynamic Balance"><br>
+      <strong>6. 1v1 G1 Boxing High-Dynamic Balance</strong><br>
+      <sub><code>GUMA 50 Hz Whole-Body Stabilization Core</code> disturbance recovery</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## System Architecture
+
+<p align="center">
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="96%" alt="GUMA Motion Studio System Architecture">
+  </a><br>
+  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, GUMA Motion Primitive Engine neural transition synthesis (~19 ms/seam), and GUMA 50 Hz Whole-Body Stabilization Core / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution (<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch 1080p Overview Film · 34 s</a>).</em></sub>
+</p>
 
 ---
 
@@ -62,157 +102,63 @@ python3 tools/audit_seam_continuity.py examples/sample_perf_program.json --expor
 python3 -IB -m unittest discover -s tests -v
 ```
 
-> **Scope &amp; IP Boundary**: `tools/audit_seam_continuity.py` implements only public `perf_program/v1` / `seam_contract/v1` kinematic &amp; safety checks. Proprietary `MotionBricks M1` / `SONIC v1.1` neural checkpoints and orchestrator binaries are not distributed here.
+> **Scope & IP Boundary**: `tools/audit_seam_continuity.py` implements only public `perf_program/v1` / `seam_contract/v1` kinematic & safety checks. Proprietary orchestrator binaries, motion retargeting/planning internals, and trained model weights are **not** distributed here.
 
 ---
 
 ## Abstract
 
-Deploying expressive, dynamic whole-body behaviors on physical bipedal humanoids remains constrained by three coupled systems challenges:
+Deploying expressive, dynamic whole-body behaviors on physical bipedal humanoids remains constrained by three coupled systems challenges: multi-scenario orchestration beyond isolated clips, continuous multi-clip stitching across distinct tempos and support stances without velocity spikes, and closed-loop physics feasibility removing kinematic jitter, foot-floor penetration, upper-limb self-collisions, and CoM drift.
 
-1. **Multi-scenario orchestration beyond isolated clips** — spanning adversarial martial arts &amp; sparring, narrative stage drama, interactive human-robot theater, multi-agent formations, and music-synchronized ensembles;
-2. **Continuous multi-clip stitching** — joining heterogeneous motion phrases with distinct tempos, root velocities, and support stances without abrupt joint-velocity spikes or visual popping; and
-3. **Closed-loop physics feasibility &amp; anti-jitter repair** — removing high-frequency kinematic jitter, foot-floor penetration, upper-limb self-collisions, and CoM drift so references track stably on real 29-DoF humanoid hardware.
-
-**GUMA Motion Studio** addresses these bottlenecks through a unified, physics-first authoring and verification architecture targeting the **Unitree G1 (29-DoF)** humanoid platform. Built atop a curated **140,966-clip** motion library and **57,321** tempo-certified phrase segments, the system integrates: (i) an **AI multi-scenario orchestrator** (`perf_program/v1`) supporting **7 scenario formats** and **1–12 synchronized robots** across 5 parametric formations; (ii) a **two-pass certified transition graph + `seam_contract/v1` + MotionBricks M1 resident neural bridge** generating dynamically consistent seams in **`~19 ms/seam`**; and (iii) an **8-node 50 Hz SONIC v1.1 / MuJoCo closed-loop physics anti-jitter &amp; balance-repair gate** enforcing hard foot-ground, upper-limb self-collision (`ArmGuard`), inter-robot spacing (`>= 0.45 m`), pelvis height (`>= 0.55 m`), and tilt-damping (`>= 60° / 0.3 s`) envelopes prior to hardware execution.
-
-> **Repository Scope**: This repository publishes the system architecture, algorithmic methodology, safety invariants, engineering benchmarks, and verified hardware demonstrations. Core orchestrator binaries and trained neural/RL weights are not hosted here; public evaluation benchmarks and interface schemas are scheduled under the [Release Roadmap](#release-roadmap).
+**GUMA Motion Studio** addresses these bottlenecks through a physics-first authoring and verification architecture targeting the **Unitree G1 (29-DoF)** humanoid platform. Built atop a curated **140,966-clip** motion library and **57,321** tempo-certified phrase segments, the system integrates: (i) an **AI multi-scenario orchestrator** (`perf_program/v1`) supporting **7 scenario formats** and **1–12 synchronized robots** across 5 parametric formations; (ii) a **two-pass certified transition graph + `seam_contract/v1` + `GUMA Motion Primitive Engine`** generating dynamically consistent seams in **`~19 ms/seam`**; and (iii) the **`GUMA 50 Hz Whole-Body Stabilization Core` + `GUMA Physics Pre-Screening Engine` (MuJoCo)** enforcing hard foot-ground, upper-limb self-collision (`ArmGuard`), inter-robot spacing (`>= 0.45 m`), pelvis height (`>= 0.55 m`), and tilt-damping (`>= 60° / 0.3 s`) envelopes prior to hardware execution.
 
 ---
 
 ## Method
 
 ### 1. Multi-Scenario AI Orchestration (`perf_program/v1` · 7 Formats · 1–12× Fleet)
+- **7 Integrated Scenario Formats**: Multi-Robot Group Performance & Martial Arts, Adversarial Combat & Duel Sparring (`G1-Boxing`), Narrative Robot Stage Play, Interactive Theater & Role-Play, LRC-Synced Vocal & Expressive Stage, Solo Expressive Presentation / Stand-Up, and Dual-Robot Interactive Dialogue.
+- **Structured Multi-Agent Motion Foundation**: **140,966** indexed motion assets across 5 semantic categories; **57,321** phrase segments audited across `0.8× / 1.0× / 1.25×` tempo-retime bands; **1,884** native multi-agent world-coordinate sequences (**6,531** individual tracks).
+- **Relational Fleet Planning (`1–12×` Unitree G1)**: Audio/cue decomposition extracts BPM, beat grids, and section energy (`verse`, `chorus`, `bridge`), supporting **`unison`**, **`mirror`**, **`canon`**, and **`pair/chain`** relations across **5 parametric formations** (Line, V-Shape, Diamond, Dual-Row, Arc) with `>= 0.45 m` clearance.
 
-Rather than treating humanoid motion as a static playlist of pre-baked clips, GUMA Motion Studio compiles multi-robot behaviors into a structured multi-track timeline program (`perf_program/v1`):
+### 2. Deterministic Seam Contract & `GUMA Motion Primitive Engine`
+- **Two-Pass Certification Funnel**: Pass 1 audits individual phrases against hardware joint limits and foot-ground constraints; Pass 2 validates directed edges across bounded tempo warping and stance compatibility.
+- **Explainable Seam Contract (`seam_contract/v1`)**: Returns `ok` | `ok_with_retime` | `reject`, machine-readable reason codes, and certified tempo-retime ratios before synthesis.
+- **Three-Tier Seam Resolution (`edge` → `GUMA Motion Primitive Engine` → `deterministic fallback` + Planner Ban-Loop)**: Pre-certified graph edges execute with zero synthesis; unlinked pairs use a warm resident GPU inference bridge (`~19 ms/seam` at `50 Hz`); any seam failing physics verification triggers deterministic banning and re-planning.
 
-- **7 Integrated Scenario Formats**:
-  1. **Multi-Robot Group Performance &amp; Martial Arts** — Tai Chi, rhythmic ensembles, and synchronized multi-agent formations;
-  2. **Adversarial Combat &amp; Duel Sparring** — two-agent exclusion and counter-move graph scheduling with energy-arc pacing;
-  3. **Narrative Robot Stage Play** — multi-character cue-synchronized blocking, speech alignment, and expressive gestures;
-  4. **Interactive Theater &amp; Role-Play** — branching audience-responsive behavioral states;
-  5. **LRC-Synced Vocal &amp; Expressive Stage** — lyric-timestamped upper-body and stance alignment;
-  6. **Solo Expressive Presentation / Stand-Up** — conversational gesture synthesis aligned with speech prosody;
-  7. **Dual-Robot Interactive Dialogue (Co-Hosting / Manzai)** — turn-taking gaze, gesture, and stance coordination.
-- **Structured Multi-Agent Motion Foundation**:
-  - **140,966** indexed motion assets across 5 semantic categories (simulation and curation bank; hardware dispatch strictly gated per clip);
-  - **57,321** choreography phrase segments audited across **`0.8× / 1.0× / 1.25×`** certified tempo-retime bands;
-  - **1,884** native multi-agent world-coordinate group sequences (**6,531** individual member tracks) preserving real spatial interaction instead of duplicated single-robot clones.
-- **Relational Fleet Planning (`1–12×` Unitree G1)**:
-  - Audio/cue decomposition extracts BPM, beat grids, bars, and section energy ranks (`verse`, `chorus`, `bridge`);
-  - Supports **`unison`**, **`mirror`**, **`canon`**, and **`pair/chain`** inter-robot relations across **5 parametric formations** (Line, V-Shape, Diamond, Dual-Row, Arc) with continuous **`>= 0.45 m`** minimum inter-robot shoulder clearance.
+### 3. `GUMA 50 Hz Whole-Body Stabilization Core` & Physics Gate
+- **Mandatory 50 Hz Closed-Loop Pass**: Every authored or retargeted sequence executes in closed loop under our 29-DoF whole-body tracking controller and `GUMA Physics Pre-Screening Engine` (MuJoCo) before export.
+- **Hard Safety Invariants**: Foot-ground penetration reject, `ArmGuard` upper-limb envelope, pelvis height `>= 0.55 m`, tilt damping `>= 60°` for `0.3 s`, independent E-Stop `<= 0.96 s`, `>= 0.45 m` multi-robot spacing, and strict simulation-only web authoring isolation.
 
-### 2. Deterministic Seam Contract &amp; MotionBricks M1 Neural Stitching
-
-Concatenating heterogeneous motion clips directly induces step discontinuities in joint velocities and root momentum that destabilize bipedal tracking controllers. GUMA Motion Studio introduces a two-pass certification funnel paired with a three-tier seam solver:
-
-- **Two-Pass Certification Funnel**:
-  - *Pass 1 (Phrase Certification)*: Audits candidate motion phrases individually against hardware joint limits, foot-ground penetration hard constraints, and closed-loop tracking residuals.
-  - *Pass 2 (Edge Graph Certification)*: Builds a directed transition graph strictly over Pass-1-certified phrases and validates transition edges under bounded tempo warping and stance-compatibility constraints.
-- **Explainable Seam Contract (`seam_contract/v1`)**:
-  - Evaluates candidate timeline placements instantaneously prior to full synthesis, returning a typed verdict (`ok` | `ok_with_retime` | `reject`), machine-readable reason codes, and certified tempo-retime ratios with beat-folding invariance.
-- **Three-Tier Seam Resolution (`edge` → `m1` → `m0s` + Plan-Layer Auto-Repair)**:
-  1. **`edge` (Certified Graph Edge)**: Zero-synthesis direct transition whenever a pre-certified edge links two phrases;
-  2. **`m1` (MotionBricks M1 Resident Neural Bridge)**: For unlinked pairs, a warm resident GPU inference service consumes outgoing and incoming boundary context windows and synthesizes pose- and velocity-continuous transition frames in **`~19 ms/seam`** (eliminating `~15 s` cold-start latency), resampled cleanly to **50 Hz**;
-  3. **`m0s` (Deterministic Fallback) &amp; Planner Ban-Loop**: If any synthesized seam fails downstream closed-loop physics verification, the planner automatically bans the offending `(phrase, bar)` edge and re-plans around it instead of forwarding an unstable transition.
-
-### 3. 50 Hz Closed-Loop Physics Anti-Jitter &amp; Balance Repair
-
-Monocular video-to-motion retargeting and neural seam synthesis inevitably introduce kinematic jitter, foot skating, arm-torso intersections, and CoM drift. GUMA Motion Studio enforces physics simulation as a **mandatory compiler pass**:
-
-- **8-Node 50 Hz MuJoCo + SONIC v1.1 Closed-Loop Verification**:
-  - Every authored or retargeted sequence executes in closed loop under the 29-DoF whole-body tracking controller at **50 Hz**, producing physically consistent, jitter-suppressed joint references and auditing tracking error before export.
-- **Hard Physics &amp; Hardware Safety Invariants**:
-  - **Foot-Ground Penetration Hard Reject**: Clips exhibiting unphysical floor penetration or excessive foot slip are blocked fail-closed during certification;
-  - **`ArmGuard` Upper-Limb Envelope**: Enforces continuous clearance between forearms, torso, and head across high-velocity swings;
-  - **Balance, Damping &amp; E-Stop Envelope**: Enforces pelvis-height lower bound (`>= 0.55 m`), tilt-angle monitoring in simulation, hardware-level damping protection (`>= 60°` sustained for `0.3 s`), and an independent emergency stop path (`<= 0.96 s`);
-  - **Multi-Robot Anti-Collision Gate**: Validates pairwise separation (`>= 0.45 m`) across all `1–12` robot tracks at every 50 Hz timestep.
-- **Simulation-Only Web Authoring Isolation**:
-  - Authoring sessions run strictly in physics simulation (live hardware dispatch disabled at the web layer). Only fully certified trajectories are exported as time-aligned per-robot execution bundles for local-LAN fleet execution.
+> **Hardware Scope Boundary**: All dynamic stage choreography, Tai Chi, and 1v1 boxing benchmarks documented here execute strictly on **Unitree G1 / G1-Boxing (29-DoF)**. Full-size **Unitree H2 / H2-X** platforms are scoped strictly to R&D bipedal locomotion and non-stage verification (never commercial dancing).
 
 ---
 
-## System Comparison
+## Hardware Demonstrations (1080p MP4)
 
-| Engineering Dimension | Manual Keyframe / Mocap Retargeting | Single-Clip Replay Systems (e.g., UniUni-Style Playback) | **GUMA Motion Studio** |
-| :--- | :--- | :--- | :--- |
-| **Scenario Scope** | Custom per-project scripting; weeks per routine | Pre-baked isolated single clips (walk / wave / fixed routines) | **7 integrated scenario formats** (`perf_program/v1`: sparring, stage play, interactive theater, martial arts, vocal, dialogue, ensembles) |
-| **Multi-Clip Stitching** | Manual curve blending in DCC tools (Blender / Maya) | Hard stop-and-reset between clips or rigid linear macros | **Two-pass certified graph + `seam_contract/v1` + MotionBricks M1 neural bridge (`~19 ms/seam`)** |
-| **Physics &amp; Anti-Jitter** | Kinematic only; stability discovered on hardware | Relies on static pre-tuned per-clip playback | **Mandatory 50 Hz SONIC v1.1 / MuJoCo closed-loop pass**, foot-ground hard reject, `ArmGuard`, planner auto-repair |
-| **Multi-Robot Fleet Control** | Manual per-unit offset duplication | Single-unit trigger or unsynchronized broadcast | **1–12× Unitree G1** relational planning (`unison`/`mirror`/`canon`), **5 formations**, `>= 0.45 m` collision gate |
-| **Motion Asset Scale** | Small ad-hoc lab folders (tens of clips) | Fixed factory preset pack | **140,966** indexed clips · **57,321** tempo-audited phrases (`0.8×/1.0×/1.25×`) · **1,884** multi-agent sequences |
-| **Safety &amp; Isolation** | Operator-dependent | Basic controller limits | Simulation-only web isolation, pelvis `>= 0.55 m`, `>= 60°/0.3 s` tilt damping, `<= 0.96 s` independent E-Stop |
-
-<sub><em>Hardware Scope Note: All dynamic whole-body orchestration and multi-robot execution benchmarks documented here target the <strong>Unitree G1 (29-DoF)</strong> humanoid platform. Full-size H2 / H2-X platforms are scoped strictly to static showcase, bipedal research, and custom SDK integration.</em></sub>
+- **System Overview Film (34 s)**: [`vid_guma_motion_studio_orchestration_en_1080p.mp4`](https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4)
+- **50 Hz Video-to-Motion Retargeting & Anti-Jitter**: [`vid_motion_studio_retarget_1080p.mp4`](https://www.lllrobots.com/assets/github-media/vid_motion_studio_retarget_1080p.mp4)
+- **Dual-G1 Dynamic Combat & Sparring**: [`vid_g1_battle_1080p.mp4`](https://www.lllrobots.com/assets/github-media/vid_g1_battle_1080p.mp4)
+- **Sim-to-Real Disturbance & Balance Robustness**: [`vid_g1_sim2real_robustness_1080p.mp4`](https://www.lllrobots.com/assets/github-media/vid_g1_sim2real_robustness_1080p.mp4)
+- **Multi-G1 Formation & Synchronized Execution**: [`vid_g1_stage_choreo_1080p.mp4`](https://www.lllrobots.com/assets/github-media/vid_g1_stage_choreo_1080p.mp4)
 
 ---
 
-## Hardware Demonstrations
+## Companion Open-Source Repositories (`github.com/guma-robots`)
 
-> Click any preview below to view the full **1080p** real-hardware / physics-verification recording.
-
-<p align="center">
-  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="94%" alt="GUMA Motion Studio Multi-Scenario Orchestration, MotionBricks M1 Seam Stitching and 50 Hz Physics Anti-Jitter Film">
-  </a><br>
-  <strong>System Overview Film: 7-Format Multi-Scenario Orchestration, MotionBricks M1 (~19 ms/seam) &amp; 50 Hz SONIC v1.1 Anti-Jitter (1080p)</strong><br>
-  <sub>End-to-end hardware &amp; closed-loop physics verification walkthrough (<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch 1080p MP4 · 34 s</a>)</sub>
-</p>
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_motion_studio_retarget_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_motion_studio_retarget.gif" width="100%" alt="50 Hz Video-to-Motion Retargeting and Anti-Jitter"></a><br>
-      <strong>1. 50 Hz Video-to-Motion Retargeting &amp; Anti-Jitter</strong><br><sub>Monocular video ingestion → 29-DoF G1 retargeting → closed-loop physics anti-jitter pass</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_battle_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_battle.gif" width="100%" alt="Dual-G1 Dynamic Combat and Sparring"></a><br>
-      <strong>2. Dual-G1 Dynamic Combat &amp; Sparring</strong><br><sub>High-impulse adversarial sparring with real-time balance recovery and upper-limb envelope protection</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_sim2real_robustness_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_sim2real_robustness.gif" width="100%" alt="Sim-to-Real Physics Robustness on Unitree G1"></a><br>
-      <strong>3. Sim-to-Real Disturbance &amp; Balance Robustness</strong><br><sub>Closed-loop push recovery and foot-contact stability transferred from MuJoCo/SONIC to physical G1</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_teleop_sonic_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_teleop_sonic.gif" width="100%" alt="50 Hz SONIC Whole-Body Tracking"></a><br>
-      <strong>4. 50 Hz SONIC Whole-Body Tracking</strong><br><sub>Low-latency whole-body reference tracking with continuous URDF joint-limit safety gating</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_stage_choreo_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_stage_choreo.gif" width="62%" alt="Multi-G1 Formation and Synchronized Stage Choreography"></a><br>
-      <strong>5. Multi-G1 Parametric Formation &amp; Synchronized Execution</strong><br><sub>Beat-locked neural seam playback with continuous <code>&gt;= 0.45 m</code> inter-robot spacing enforcement</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Release Roadmap
-
-| Component | Status | Scope |
-| :--- | :---: | :--- |
-| **System Architecture, `perf_program/v1` &amp; `seam_contract/v1` Specs** | **Available (This Repo)** | Public methodology, safety invariants, and hardware verification protocol |
-| **Open-Source Supporting Utilities (Pure Python stdlib)** | **Live Now** | [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) · [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench) · [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) |
-| **Offline Seam Certification Benchmark &amp; Evaluation Clips** | **Coming Soon** | Reproducible seam-verdict test suite and anonymized tracking residuals |
-| **MotionBricks M1 Seam-Bridge Interface Schema** | **Coming Soon** | Standardized client protocol specification for research evaluation |
-| **Core Orchestrator Engine &amp; Trained Tracking Policies** | **Closed / Research &amp; Enterprise License** | Not distributed as raw source or model weights |
+- [`guma-robots-studio`](https://github.com/guma-robots/guma-robots-studio) · [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) · [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) · [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench)
 
 ---
 
 ## Citation
 
-If you reference the GUMA Motion Studio architecture, seam certification contract, or humanoid fleet safety invariants in your research or engineering work, please cite:
-
 ```bibtex
 @misc{guma2026motionstudio,
-  title        = {GUMA Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, Neural Seam Stitching, and 50Hz Physics Anti-Jitter Repair for Humanoid Fleets},
+  title        = {GUMA Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50Hz Closed-Loop Stabilization for Humanoid Fleets},
   author       = {GUMA Robots Systems Engineering Team},
   year         = {2026},
   howpublished = {\url{https://github.com/guma-robots/guma-motion-studio}},
-  note         = {System architecture specification and hardware verification suite for Unitree G1 (29-DoF)}
+  note         = {v1.1.0 system architecture specification and hardware verification suite for Unitree G1 (29-DoF)}
 }
 ```
 
@@ -221,4 +167,4 @@ If you reference the GUMA Motion Studio architecture, seam certification contrac
 ## License & Maintainer
 
 Documentation and public specifications in this repository are released under [Apache-2.0](LICENSE).  
-Maintained by [GUMA Robots](https://www.lllrobots.com/en/motion-studio.html).
+Maintained by [GUMA Robots](https://www.lllrobots.com/en/motion-studio.html) · Interactive 3D Sandbox: [https://www.lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/).
