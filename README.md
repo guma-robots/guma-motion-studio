@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>GUMA Motion Studio</h1>
+<h1>Motion Studio</h1>
 <h3>Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50 Hz Closed-Loop Stabilization for Humanoid Fleets</h3>
 
 <p>
@@ -81,9 +81,9 @@ Test all **8 pre-baked 50 Hz choreography scenarios live without login** in our 
 
 <p align="center">
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="96%" alt="GUMA Motion Studio System Architecture">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="96%" alt="Motion Studio System Architecture">
   </a><br>
-  <sub><em>Figure 1: End-to-end architecture of GUMA Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, GUMA Motion Primitive Engine neural transition synthesis (~19 ms/seam), and GUMA 50 Hz Whole-Body Stabilization Core / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution (<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch 1080p Overview Film · 34 s</a>).</em></sub>
+  <sub><em>Figure 1: End-to-end architecture of Motion Studio — from multi-scenario intent/audio ingestion and relational fleet planning through deterministic seam certification, GUMA Motion Primitive Engine neural transition synthesis (~19 ms/seam), and GUMA 50 Hz Whole-Body Stabilization Core / MuJoCo closed-loop physics anti-jitter &amp; balance repair prior to per-robot execution (<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">Watch 1080p Overview Film · 34 s</a>).</em></sub>
 </p>
 
 ---
@@ -112,7 +112,7 @@ python3 -IB -m unittest discover -s tests -v
 
 Deploying expressive, dynamic whole-body behaviors on physical bipedal humanoids remains constrained by three coupled systems challenges: multi-scenario orchestration beyond isolated clips, continuous multi-clip stitching across distinct tempos and support stances without velocity spikes, and closed-loop physics feasibility removing kinematic jitter, foot-floor penetration, upper-limb self-collisions, and CoM drift.
 
-**GUMA Motion Studio** addresses these bottlenecks through a physics-first authoring and verification architecture targeting the **Unitree G1 (29-DoF)** humanoid platform. Built atop a curated **140,966-clip** motion library and **57,321** tempo-certified phrase segments, the system integrates: (i) an **AI multi-scenario orchestrator** (`perf_program/v1`) supporting **7 scenario formats** and **1–12 synchronized robots** across 5 parametric formations; (ii) a **two-pass certified transition graph + `seam_contract/v1` + `GUMA Motion Primitive Engine`** generating dynamically consistent seams in **`~19 ms/seam`**; and (iii) the **`GUMA 50 Hz Whole-Body Stabilization Core` + `GUMA Physics Pre-Screening Engine` (MuJoCo)** enforcing hard foot-ground, upper-limb self-collision (`ArmGuard`), inter-robot spacing (`>= 0.45 m`), pelvis height (`>= 0.55 m`), and tilt-damping (`>= 60° / 0.3 s`) envelopes prior to hardware execution.
+**Motion Studio** addresses these bottlenecks through a physics-first authoring and verification architecture targeting the **Unitree G1 (29-DoF)** humanoid platform. Built atop a curated **140,966-clip** motion library and **57,321** tempo-certified phrase segments, the system integrates: (i) an **AI multi-scenario orchestrator** (`perf_program/v1`) supporting **7 scenario formats** and **1–12 synchronized robots** across 5 parametric formations; (ii) a **two-pass certified transition graph + `seam_contract/v1` + `GUMA Motion Primitive Engine`** generating dynamically consistent seams in **`~19 ms/seam`**; and (iii) the **`GUMA 50 Hz Whole-Body Stabilization Core` + `GUMA Physics Pre-Screening Engine` (MuJoCo)** enforcing hard foot-ground, upper-limb self-collision (`ArmGuard`), inter-robot spacing (`>= 0.45 m`), pelvis height (`>= 0.55 m`), and tilt-damping (`>= 60° / 0.3 s`) envelopes prior to hardware execution.
 
 ---
 
@@ -156,7 +156,7 @@ Deploying expressive, dynamic whole-body behaviors on physical bipedal humanoids
 
 ```bibtex
 @misc{guma2026motionstudio,
-  title        = {GUMA Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50Hz Closed-Loop Stabilization for Humanoid Fleets},
+  title        = {Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50Hz Closed-Loop Stabilization for Humanoid Fleets},
   author       = {GUMA Robots Systems Engineering Team},
   year         = {2026},
   howpublished = {\url{https://github.com/guma-robots/guma-motion-studio}},
@@ -170,3 +170,11 @@ Deploying expressive, dynamic whole-body behaviors on physical bipedal humanoids
 
 Documentation and public specifications in this repository are released under [Apache-2.0](LICENSE).  
 Maintained by [GUMA Robots](https://www.lllrobots.com/en/motion-studio.html) · Interactive 3D Sandbox: [https://www.lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/).
+
+---
+
+## Companion Open-Source Ecosystem & Online Workbenches
+
+- **Zero-Login Online Workbenches**: [Robots Studio](https://www.lllrobots.com/studio-demo/) · [Motion Studio](https://www.lllrobots.com/motion-demo/) · [DAQ Center](https://www.lllrobots.com/daq-demo/)
+- **Open Tools & Benchmark Data**: [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) (Episode QA) · [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) (Curated Index) · [Hugging Face `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)
+- **Hardware & Fleet Sourcing**: [GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/)

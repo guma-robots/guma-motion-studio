@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>GUMA Motion Studio</h1>
+<h1>Motion Studio</h1>
 <h3>面向人形机器人集群的多场景全身运动编排、GUMA 自研动作基元无痕拼接引擎与 50 Hz 闭环物理防抖修复系统</h3>
 
 <p>
@@ -80,9 +80,9 @@
 
 <p align="center">
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="96%" alt="GUMA Motion Studio 系统架构图">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="96%" alt="Motion Studio 系统架构图">
   </a><br>
-  <sub><em>图 1：GUMA Motion Studio 端到端系统架构 —— 从多场景意图/音频解析与集群关系规划，经确定性接缝契约认证与 GUMA 自研动作基元无痕拼接引擎（~19 ms/seam），到 GUMA 50Hz 全身实时防抖核 / MuJoCo 闭环物理预筛后导出分机同步执行（<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">观看 1080P 总览片 · 34 s</a>）。</em></sub>
+  <sub><em>图 1：Motion Studio 端到端系统架构 —— 从多场景意图/音频解析与集群关系规划，经确定性接缝契约认证与 GUMA 自研动作基元无痕拼接引擎（~19 ms/seam），到 GUMA 50Hz 全身实时防抖核 / MuJoCo 闭环物理预筛后导出分机同步执行（<a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_orchestration_en_1080p.mp4">观看 1080P 总览片 · 34 s</a>）。</em></sub>
 </p>
 
 ---
@@ -109,7 +109,7 @@ python3 -IB -m unittest discover -s tests -v
 
 ## 摘要
 
-**GUMA Motion Studio** 面向 **Unitree G1（29-DoF）** 构建了物理优先的全身运动编排与验证体系。依托 **140,966** 条索引动作资产与 **57,321** 个变速认证片段，系统集成：（1）支持 **7 种场景模式** 与 **1–12 台 G1** 5 种参数化队形的 **AI 多场景编排器（`perf_program/v1`）**；（2）**两遍认证过渡图 + `seam_contract/v1` + `GUMA 自研动作基元无痕拼接引擎`（`~19 ms/seam`）**；（3）**`GUMA 50Hz 全身实时防抖核` + `GUMA 物理防摔预筛引擎`（MuJoCo）**，在任何轨迹下发至真机前强制执行脚穿地硬拦截、`ArmGuard` 上肢防碰、机间 `>= 0.45 m` 间距、骨盆下界 `>= 0.55 m` 及倾倒阻尼保护（`>= 60° / 0.3 s`）。
+**Motion Studio** 面向 **Unitree G1（29-DoF）** 构建了物理优先的全身运动编排与验证体系。依托 **140,966** 条索引动作资产与 **57,321** 个变速认证片段，系统集成：（1）支持 **7 种场景模式** 与 **1–12 台 G1** 5 种参数化队形的 **AI 多场景编排器（`perf_program/v1`）**；（2）**两遍认证过渡图 + `seam_contract/v1` + `GUMA 自研动作基元无痕拼接引擎`（`~19 ms/seam`）**；（3）**`GUMA 50Hz 全身实时防抖核` + `GUMA 物理防摔预筛引擎`（MuJoCo）**，在任何轨迹下发至真机前强制执行脚穿地硬拦截、`ArmGuard` 上肢防碰、机间 `>= 0.45 m` 间距、骨盆下界 `>= 0.55 m` 及倾倒阻尼保护（`>= 60° / 0.3 s`）。
 
 ---
 
@@ -143,7 +143,7 @@ python3 -IB -m unittest discover -s tests -v
 
 ```bibtex
 @misc{guma2026motionstudio,
-  title        = {GUMA Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50Hz Closed-Loop Stabilization for Humanoid Fleets},
+  title        = {Motion Studio: Multi-Scenario Whole-Body Motion Orchestration, GUMA Motion Primitive Engine, and 50Hz Closed-Loop Stabilization for Humanoid Fleets},
   author       = {GUMA Robots Systems Engineering Team},
   year         = {2026},
   howpublished = {\url{https://github.com/guma-robots/guma-motion-studio}},
@@ -154,3 +154,11 @@ python3 -IB -m unittest discover -s tests -v
 ---
 
 本仓库公开文档与架构规范按 [Apache-2.0](LICENSE) 协议发布。维护方：[GUMA Robots](https://www.lllrobots.com/motion-studio.html) · 在线 3D 沙盒：[https://www.lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/)。
+
+---
+
+## 配套开源生态与免登录在线工作台
+
+- **免登录在线交互工作台**：[Robots Studio](https://www.lllrobots.com/studio-demo/) · [Motion Studio](https://www.lllrobots.com/motion-demo/) · [DAQ Center](https://www.lllrobots.com/daq-demo/)
+- **开源工具与基准数据集**：[`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit)（具身数采质检） · [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics)（宇树开源全栈索引） · [Hugging Face `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)
+- **整机采购与维保生态**：[鼓马机器人 GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/)

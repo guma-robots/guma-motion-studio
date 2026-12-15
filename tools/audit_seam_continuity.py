@@ -2,7 +2,7 @@
 """Zero-dependency open-spec seam continuity and anti-jitter auditor for perf_program/v1 trajectories.
 
 Evaluates 50 Hz multi-robot humanoid motion trajectories against the public
-GUMA Motion Studio `perf_program/v1` and `seam_contract/v1` kinematic & safety
+Motion Studio `perf_program/v1` and `seam_contract/v1` kinematic & safety
 envelopes:
   - Per-seam joint angular velocity (|dq/dt|) and acceleration (|d2q/dt2|) spike detection
   - High-frequency jitter index (3rd-derivative jerk RMS, rad/s^3)
@@ -36,7 +36,7 @@ VALID_SCENARIO_FORMATS = frozenset({
     "dual_dialogue",
 })
 
-# Published GUMA Motion Studio safety & continuity thresholds (Unitree G1 29-DoF @ 50 Hz)
+# Published Motion Studio safety & continuity thresholds (Unitree G1 29-DoF @ 50 Hz)
 DEFAULT_MAX_JOINT_VEL_RAD_S = 6.0
 DEFAULT_RETIME_JOINT_VEL_RAD_S = 4.5
 DEFAULT_MAX_JOINT_ACC_RAD_S2 = 45.0
@@ -604,7 +604,7 @@ def format_markdown_report(report: ProgramAuditReport) -> str:
     status = "PASS" if report.passed else "FAIL"
     spacing_txt = f"{report.min_inter_robot_spacing_m:.3f} m" if report.min_inter_robot_spacing_m is not None else "n/a (single robot)"
     lines = [
-        f"# GUMA Motion Studio Seam Continuity & Anti-Jitter Audit - `{report.program_id}`",
+        f"# Motion Studio Seam Continuity & Anti-Jitter Audit - `{report.program_id}`",
         "",
         f"- **Status**: **{status}** | **Overall Smoothness Score**: `{report.overall_smoothness_score:.2f} / 100`",
         f"- **Format**: `{report.scenario_format}` | **Sample Rate**: `{report.sample_rate_hz:.1f} Hz` | **Robots**: `{report.robot_count}` | **Frames**: `{report.frame_count}`",
