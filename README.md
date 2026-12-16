@@ -25,10 +25,14 @@
   <a href="https://www.lllrobots.com/motion-demo/"><strong>8-Scene Motion Sandbox</strong></a> ·
   <a href="https://www.lllrobots.com/studio-demo/"><strong>3D Studio Sandbox</strong></a> ·
   <a href="https://www.lllrobots.com/en/motion-studio.html"><strong>Product Portal</strong></a> ·
+  <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio"><strong>Fleet Quote</strong></a> ·
   <a href="#citation"><strong>Citation</strong></a>
 </p>
 
 </div>
+
+> **⚡ 1-Line 30-Second Quickstart (`0` Deps)**: `git clone https://github.com/guma-robots/guma-motion-studio.git && cd guma-motion-studio && python3 -IB -m unittest discover -s tests -v`  
+> **⭐ Star this repo** to track 50 Hz whole-body orchestration & seam stabilization releases · **💬 [Motion Choreography Q&A](https://github.com/guma-robots/guma-motion-studio/discussions)** · **📦 [G1 Stage Fleet Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio)** · **🔍 [48-Pt Used Inspection](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio)**
 
 ---
 
@@ -176,6 +180,6 @@ Maintained by [GUMA Robots](https://www.lllrobots.com/en/motion-studio.html) · 
 ## Companion Open-Source Ecosystem & Online Workbenches
 
 - **Zero-Login Online Workbenches**: [Robots Studio](https://www.lllrobots.com/studio-demo/) · [Motion Studio](https://www.lllrobots.com/motion-demo/) · [DAQ Center](https://www.lllrobots.com/daq-demo/)
-- **2026 Answer Hub & Open Tools**: [`lllrobots.com/en/guides/`](https://www.lllrobots.com/en/guides/) (8-Track Q&As) · [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) (`v1.0.0` Episode QA) · [`unitree-used-inspection-cli`](https://github.com/guma-robots/unitree-used-inspection-cli) (`v1.0.0` 48-Pt Used Inspection) · [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) (`v1.1.0` Index)
+- **2026 Answer Hub & Open Tools**: [`lllrobots.com/en/guides/`](https://www.lllrobots.com/en/guides/?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio) (8-Track Q&As) · [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) (`v1.0.0` Episode QA) · [`unitree-used-inspection-cli`](https://github.com/guma-robots/unitree-used-inspection-cli) (`v1.0.0` 48-Pt Used Inspection) · [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) (`v1.1.0` Index)
 - **Hugging Face Benchmark Datasets**: [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench) · [`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark) · [`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench) · [`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)
-- **Hardware & Fleet Sourcing**: [GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/) · [JiFuBao (`48-Pt Inspection`)](https://robotandpet.com/en/guides/48-point-video-inspection.html)
+- **Hardware & Fleet Sourcing**: [GUMA Robots Quote (`EXW/FOB/DDP`)](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio) · [GoomRobot](https://goomrobot.com/?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio) · [JiFuBao (`48-Pt Inspection`)](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme&utm_campaign=guma-motion-studio)
