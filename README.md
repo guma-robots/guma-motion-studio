@@ -1,8 +1,13 @@
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio) | CN `400-160-6010` / Used `400-110-1606`
-> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio)
-> **Custom Dev & Shanghai Showroom**: [**Unitree G1 / R1 Physics Choreography & Motion Dev**](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=guma-motion-studio)
+> **Engineer & Buyer Direct Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**3-Field Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-motion-studio) | CN `400-160-6010` / Pre-Owned `400-110-1606`
+> **New Unitree Export & Custom Dev**: [**goomrobot.com Wholesale Quote (EXW-DDP)**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-motion-studio) | [**Motion Studio 50 Hz Choreography**](https://goomrobot.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-motion-studio) | [**Shanghai Showroom**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-motion-studio)
+> **48-Pt Checked Pre-Owned Unitree**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-motion-studio) | [**Used Valuation Guide**](https://robotandpet.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-motion-studio)
+> **Hardware Boundaries**: Stage choreography runs on **G1 / R1** only (`H1-2 / H2 / H2-X` are research & static display only); standard `B2 / B2-W / Go2-W` are `IP67` weatherproof only (`!= B2-Ex`, Zone 1/2 needs certified `B2-Ex`); `Go2 AIR / PRO` lack low-level `unitree_sdk2` (use `Go2 EDU`).
+
+| Quick Spec | Verified Scope |
+|---|---|
+| **Stack** | 50 Hz Multi-Robot Choreography, Seam Stitching, Anti-Jitter |
+| **Local Check** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 <div align="center">
